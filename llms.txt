@@ -1,0 +1,72 @@
+# Çamlıca Köşk
+
+> Çamlıca Köşk, İstanbul’da 3 mekanı ve 9 salon/bahçesi olan bir düğün ve davet mekanı markasıdır: Üsküdar (Anadolu Yakası), Seyrantepe (Kağıthane, Avrupa Yakası), Denizköşkler (Avcılar, Avrupa Yakası). Düğün, nişan, kına, söz, kurumsal etkinlik ve mezuniyet organizasyonları yapar.
+
+> Çamlıca Köşk is a wedding and event venue brand in Istanbul, Turkey, with 3 venues and 9 halls and gardens in Üsküdar, Kağıthane, Avcılar.
+
+## Mekanlar / Venues
+
+### Çamlıca Köşk — Üsküdar, İstanbul
+
+Çamlıca Köşk, İstanbul Anadolu Yakası’nda, Üsküdar’da bir düğün ve davet mekanıdır. 5 ayrı alanı vardır: Davet Evi ve Cam Salon kapalı salonlar; Gül Bahçesi, Gönül Bahçesi ve Kamelya Bahçesi açık hava bahçeleri. Yemekli davetlerde 150–600 kişiyi, kokteyl düzeninde 900 kişiye kadar misafiri ağırlar. Düğün, nişan, kına, söz, kurumsal etkinlik ve mezuniyet organizasyonları yapılır. Tüm alanlar gelmeden önce 360° sanal turla gezilebilir.
+
+- Sayfa: https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/uskudar/
+- English: https://keremalperbatal.github.io/camlica-kosk-site/en/venues/uskudar/
+- Adres: Küçük Çamlıca, Saadet Sk. No:3/5, Üsküdar / İstanbul
+- Telefon / WhatsApp: 0541 451 71 16 (+905414517116)
+- Bölge: Üsküdar, Çamlıca, Küçük Çamlıca — Anadolu Yakası
+- Kapasite: yemekli 150–600 kişi, kokteyl 900 kişiye kadar
+- Harita: https://www.google.com/maps/search/?api=1&query=%C3%87aml%C4%B1ca+K%C3%B6%C5%9Fk+Saadet+Sokak+No+3+%C3%9Csk%C3%BCdar+%C4%B0stanbul
+- Salonlar:
+  - [Davet Evi](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/uskudar/davet-evi/) — Salon, yemekli 250 / kokteyl 400 kişi, 360° sanal tur var. Avizeli, cam cepheli davet salonu. Cam kapısı açık terasa ve bahçeye açılır; pasta köşesi ve çiçekli nikâh kemeri salonun içindedir.
+  - [Gül Bahçesi](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/uskudar/gul-bahcesi/) — Bahçe, yemekli 300 / kokteyl 450 kişi, 360° sanal tur var. Ağaçların gölgesinde kurulan bir bahçe. Ahşap duvar boyunca dizilen masalar, çiçekli tavanın altında dans pisti ve manzara.
+  - [Gönül Bahçesi](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/uskudar/gonul-bahcesi/) — Bahçe, yemekli 600 / kokteyl 900 kişi, 360° sanal tur var. Sokak girişinden bahçe kapısına, karşılama alanından gelin yoluna uzanan geniş bir bahçe. Beyaz ağaç, dans pisti ve bahçenin uç noktasındaki manzara.
+  - [Cam Salon](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/uskudar/cam-salon/) — Salon, yemekli 150 / kokteyl 250 kişi, 360° sanal tur var. Boydan boya camlarla çevrili, ışık alan salon. Manzara pencerelerinin önünde masalar; sahne ve nikâh köşesi bir arada.
+  - [Kamelya Bahçesi](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/uskudar/kamelya-bahcesi/) — Bahçe, yemekli 450 / kokteyl 700 kişi, 360° sanal tur var. Merdivenlerle inilen, katmanlı bir bahçe. Bahçe yolu boyunca uzun masalar, yuvarlak masalar, çiçekli tavan, dans pisti ve ağaç altı köşesi.
+
+### Çamlıca Köşk Seyrantepe — Kağıthane, İstanbul
+
+Çamlıca Köşk Seyrantepe, İstanbul Avrupa Yakası’nda, Kağıthane’de bir düğün ve davet mekanıdır. 2 ayrı alanı vardır: Teras ve Kubbe kapalı salonlar. Yemekli davetlerde 200–700 kişiyi, kokteyl düzeninde 1000 kişiye kadar misafiri ağırlar. Düğün, nişan, kına, söz, kurumsal etkinlik ve mezuniyet organizasyonları yapılır.
+
+- Sayfa: https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/seyrantepe/
+- English: https://keremalperbatal.github.io/camlica-kosk-site/en/venues/seyrantepe/
+- Adres: Seyrantepe Mah., Şantiye Sk., 700. Yıl Parkı No:1, Kağıthane / İstanbul
+- Telefon / WhatsApp: 0531 027 68 83 (+905310276883)
+- Bölge: Seyrantepe, Kağıthane — Avrupa Yakası
+- Kapasite: yemekli 200–700 kişi, kokteyl 1000 kişiye kadar
+- Harita: https://www.google.com/maps/search/?api=1&query=%C3%87aml%C4%B1ca+K%C3%B6%C5%9Fk+Kubbe+%C5%9Eantiye+Sokak+700+Y%C4%B1l+Park%C4%B1+Ka%C4%9F%C4%B1thane+%C4%B0stanbul
+- Salonlar:
+  - [Teras](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/seyrantepe/teras/) — Salon, yemekli 200 / kokteyl 300 kişi. Ahşap kirişli tavanı ve sıcak ışığıyla samimi bir teras salon.
+  - [Kubbe](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/seyrantepe/kubbe/) — Salon, yemekli 700 / kokteyl 1000 kişi. Kubbeli tavanı, kristal avizeleri ve parke dans alanıyla görkemli bir salon. Dışarıda havuzun ortasındaki adaya kurulan masalarla açık hava daveti de mümkün.
+
+### Çamlıca Köşk Denizköşkler — Avcılar, İstanbul
+
+Çamlıca Köşk Denizköşkler, İstanbul Avrupa Yakası’nda, Avcılar’da bir düğün ve davet mekanıdır. 2 ayrı alanı vardır: Teras Salon kapalı salon; Garden açık hava bahçesi. Yemekli davetlerde 350–500 kişiyi, kokteyl düzeninde 800 kişiye kadar misafiri ağırlar. Düğün, nişan, kına, söz, kurumsal etkinlik ve mezuniyet organizasyonları yapılır.
+
+- Sayfa: https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/denizkoskler/
+- English: https://keremalperbatal.github.io/camlica-kosk-site/en/venues/denizkoskler/
+- Adres: Denizköşkler, Kemal Sunal Cd. No:58, Avcılar / İstanbul
+- Telefon / WhatsApp: 0532 454 18 39 (+905324541839)
+- Bölge: Avcılar, Denizköşkler — Avrupa Yakası
+- Kapasite: yemekli 350–500 kişi, kokteyl 800 kişiye kadar
+- Harita: https://www.google.com/maps/search/?api=1&query=%C3%87aml%C4%B1ca+K%C3%B6%C5%9Fk+Denizk%C3%B6%C5%9Fkler+Kemal+Sunal+Caddesi+No+58+Avc%C4%B1lar+%C4%B0stanbul
+- Salonlar:
+  - [Teras Salon](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/denizkoskler/teras-salon/) — Salon, yemekli 350 / kokteyl 500 kişi. Kristal avizeli, yeşil tavan süslemeli geniş bir salon. Boydan boya pencereleri ağaçlara bakar; yuvarlak ve uzun masalar bir arada kurulabilir.
+  - [Garden](https://keremalperbatal.github.io/camlica-kosk-site/mekanlar/denizkoskler/garden/) — Bahçe, yemekli 500 / kokteyl 800 kişi. Yeşil tavan süslemeleri, çiçekli masalar ve geniş pencerelerle aydınlık bir davet alanı.
+
+## Sık sorulan sorular
+
+- **Çamlıca Köşk’ün mekanları nerede?** İstanbul’da 3 mekanımız var: Üsküdar, Seyrantepe (Kağıthane), Denizköşkler (Avcılar). Üsküdar Anadolu Yakası’nda; Seyrantepe ve Denizköşkler Avrupa Yakası’ndadır.
+- **Kaç kişilik düğün yapılabiliyor?** Salona göre yemekli davetlerde 150 ile 700 kişi arası. Kokteyl düzeninde daha fazla misafir ağırlanabilir. Her salonun kapasitesi kendi sayfasında yazar.
+- **Hangi organizasyonları yapıyorsunuz?** Düğün, nişan, kına, söz ve kız isteme, kurumsal etkinlikler, şirket yemekleri, mezuniyet törenleri ve özel davetler.
+- **Bahçe düğünü ve kapalı salon seçeneği var mı?** Evet. Üsküdar’da üç açık hava bahçesi (Gül, Gönül ve Kamelya Bahçesi) ve iki kapalı salon (Davet Evi ve Cam Salon) var. Seyrantepe ve Denizköşkler’de de kapalı salon ve açık alan bulunur.
+- **Organizasyona neler dahil?** Mekan hazırlığı ve dekorasyon, yemek ve ikram, ses-ışık-sahne, fotoğraf-video ve karşılama birlikte planlanabilir. Paket içeriği tarihe ve kişi sayısına göre belirlenir.
+- **Fiyatlar nasıl belirleniyor?** Fiyat; tarih, salon, kişi sayısı ve menüye göre değişir. Tarihinizi ve kişi sayınızı WhatsApp’tan gönderin, size teklif hazırlayalım.
+- **Ne kadar önceden rezervasyon yapmalıyız?** İlkbahar ve yaz hafta sonları önce dolar; 6–12 ay önceden yer ayırtmanız önerilir. Hafta içi ve kış aylarında yer bulmak daha kolaydır.
+- **Rezervasyondan önce mekanı görebilir miyiz?** Evet. Önce bu sitedeki 360° sanal turla salonları gezebilir, ardından şubeyle görüşüp mekanı yerinde görmeye gelebilirsiniz.
+
+## Bağlantılar
+
+- Ana sayfa: https://keremalperbatal.github.io/camlica-kosk-site/
+- English: https://keremalperbatal.github.io/camlica-kosk-site/en/
+- Site haritası: https://keremalperbatal.github.io/camlica-kosk-site/sitemap.xml
